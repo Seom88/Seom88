@@ -13,7 +13,6 @@ and I ship them, not just demo them.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/seom88)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Seom88)
 [![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/Seom88)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cesarfigue06@gmail.com)
 
 </div>
 
@@ -21,7 +20,7 @@ and I ship them, not just demo them.
 
 ## 🚀 Featured projects
 
-### [GitOps platform on k3s / AlmaLinux](https://github.com/Seom88/gitops-platform)
+### [GitOps platform on k3s / Debian](https://github.com/Seom88/gitops-platform)
 A real daily-use cluster — not a demo: photos, files, dashboards and backups run on it.
 ArgoCD App-of-Apps with sync-wave ordering, Cilium eBPF (kube-proxy replacement, Gateway API,
 Hubble), default-deny `CiliumNetworkPolicy` across 11 charts, SOPS + age encrypted secrets in git,
@@ -31,19 +30,20 @@ the trade-offs — including designing Vault and deliberately pausing it for SOP
 
 `Kubernetes` `ArgoCD` `Helm` `Cilium` `SOPS` `CloudNativePG` `Velero` `Prometheus` `Tailscale`
 
+
+### [Ansible-built k3s cluster with Cilium & GitOps](https://github.com/Seom88/infra-ansible-k3s)
+One `ansible-playbook` run builds a production-shaped Kubernetes cluster from a clean AlmaLinux 9/10 or Debian 13 host:
+k3s with encrypted secrets, kube-proxy-free Cilium, ArgoCD HA, Longhorn prerequisites, Tailscale edge,
+per-role firewall ownership, pinned versions with honest idempotent re-runs, and ansible-lint CI.
+
+`Ansible` `k3s` `Cilium` `ArgoCD` `Helm` `AlmaLinux` `Debian`
+
 ### [Immutable infrastructure & declarative K8s with Talos + Proxmox](https://github.com/Seom88/infra-terraform-talos)
 Modular Terraform (provider-agnostic modules; Proxmox prod + Libvirt dev, 4 environments, 57 validation
 blocks, S3 remote state) bootstrapping a Talos Linux HA cluster from a single `terraform apply` in ~8 minutes.
 Cilium 1.20 via Helm + Gateway API, ArgoCD GitOps from day zero, GitHub Actions deploy/destroy pipeline.
 
 `Terraform` `Talos Linux` `Proxmox VE` `Kubernetes` `GitHub Actions` `IaC`
-
-### [Ansible-built k3s cluster with Cilium & GitOps](https://github.com/Seom88/infra-ansible-k3s)
-One `ansible-playbook` run builds a production-shaped Kubernetes cluster from a clean AlmaLinux host:
-k3s with encrypted secrets, kube-proxy-free Cilium, ArgoCD HA, Longhorn prerequisites, Tailscale edge,
-per-role firewall ownership, pinned versions with honest idempotent re-runs, and ansible-lint CI.
-
-`Ansible` `k3s` `Cilium` `ArgoCD` `Helm` `AlmaLinux`
 
 ### [PESV — Road Safety & Fleet Management Platform](https://app.investigaciongipia.com/)
 Degree project (2025): full-stack web app for strategic road-safety plans and vehicle fleet management.
@@ -122,6 +122,6 @@ ASP.NET Web API / C# / Entity Framework, 50+ REST endpoints, production deploys 
 <div align="center">
 
 **Open to DevOps / Platform / Kubernetes opportunities.**
-The fastest way to reach me is [LinkedIn](https://linkedin.com/in/seom88) or [email](mailto:cesarfigue06@gmail.com).
+The fastest way to reach me is [LinkedIn](https://linkedin.com/in/seom88).
 
 </div>
